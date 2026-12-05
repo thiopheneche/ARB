@@ -1,0 +1,82 @@
+{
+  "timestamp_utc": "2026-12-05T03:09:48Z",
+  "blocks": {
+    "arbitrum": 530311959,
+    "optimism": 160420705,
+    "base": 66249062,
+    "ethereum": 26561187
+  },
+  "shared_tokens": [
+    "WETH",
+    "USDC",
+    "USDT",
+    "DAI",
+    "WBTC",
+    "cbBTC",
+    "LINK",
+    "UNI"
+  ],
+  "global_prices_usd": {
+    "WETH": 1379.0101175598566,
+    "USDC": 1.0,
+    "USDT": 1.0,
+    "DAI": 1.0,
+    "WBTC": 43476.63970637746,
+    "cbBTC": 43823.0808960983,
+    "LINK": 7.265304803355173,
+    "UNI": 3.7128651191269118
+  },
+  "scenario_1_l2_arb": {
+    "solve_ms": 109.32,
+    "gross_usd": 2.3094,
+    "gas_usd": 0.0336,
+    "net_usd": 2.2758,
+    "active_chains": [
+      "arbitrum",
+      "optimism",
+      "base"
+    ]
+  },
+  "scenario_2_all4_raw": {
+    "solve_ms": 134.81,
+    "gross_usd": 5.1875,
+    "gas_usd": 11.7451,
+    "net_usd": -6.5576
+  },
+  "scenario_2_all4_pruned": {
+    "solve_ms": 143.95,
+    "gross_usd": 2.3094,
+    "gas_usd": 0.0336,
+    "net_usd": 2.2758,
+    "active_chains": [
+      "arbitrum",
+      "optimism",
+      "base"
+    ]
+  },
+  "scenario_3_skewed_rebal": {
+    "solve_ms": 189.09,
+    "gross_cash_usd": 1.5152,
+    "rebal_benefit_usd": 299.3233,
+    "gas_usd": 0.0928,
+    "net_risk_adj_usd": 299.2299,
+    "per_chain_flows_usd": {
+      "arbitrum": {
+        "WETH": -3195.51,
+        "USDC": 8465.25,
+        "USDT": 2.9,
+        "DAI": -5040.0,
+        "WBTC": -237.99
+      },
+      "optimism": {
+        "WETH": -239.8,
+        "WBTC": 239.7
+      },
+      "base": {
+        "WETH": 3433.51,
+        "USDC": -8465.41,
+        "DAI": 5038.88
+      }
+    }
+  }
+}

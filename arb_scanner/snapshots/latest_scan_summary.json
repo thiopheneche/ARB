@@ -1,0 +1,577 @@
+[
+  {
+    "chain": "ethereum",
+    "block_number": 26561012,
+    "timestamp_utc": "2026-12-05T02:34:36Z",
+    "snapshot_path": "arb_scanner/snapshots\\ethereum_block_26561012.json",
+    "num_tokens": 16,
+    "num_pools": 121,
+    "active_v2": 51,
+    "active_v3": 70,
+    "gas_price_gwei": 6.812560538,
+    "native_usd": 1385.2455916096262,
+    "full_p2_time_ms": 450.27,
+    "full_p2_gross_usd": 3.590035,
+    "full_p2_dual_usd": 3.839472,
+    "full_p2_min_flow_usd": -36.427955,
+    "full_p2_active_pools": 54,
+    "v2_p2_time_ms": 95.4,
+    "v2_p1_time_ms": 707.79,
+    "v2_speedup": 7.42,
+    "v2_p2_gross_usd": 1.066087,
+    "v2_p1_gross_usd": 0.0,
+    "top_cycles": [
+      {
+        "hops": 3,
+        "start_token": "DAI",
+        "path": "DAI -> USDC -> LINK -> DAI",
+        "edge_bps": 397.89,
+        "opt_in_tokens": 28.370420868839204,
+        "opt_in_usd": 28.3704,
+        "gross_profit_usd": 0.559369,
+        "gas_usd": 3.302974,
+        "net_profit_usd": -2.743605,
+        "legs": [
+          {
+            "dex": "UniswapV3_1bps",
+            "type": "V3",
+            "address": "0x5777d92f208679db4b9778590fa3cab3ac9e2168",
+            "in": "28.3704 DAI",
+            "out": "28.3657 USDC",
+            "fee_bps": 1.0
+          },
+          {
+            "dex": "UniswapV3_30bps",
+            "type": "V3",
+            "address": "0xfad57d2039c21811c8f2b5d5b65308aa99d31559",
+            "in": "28.3657 USDC",
+            "out": "3.91268 LINK",
+            "fee_bps": 30.0
+          },
+          {
+            "dex": "UniswapV2",
+            "type": "V2",
+            "address": "0x6d4fd456edeca58cf53a8b586cd50754547dbdb2",
+            "in": "3.91268 LINK",
+            "out": "28.9298 DAI",
+            "fee_bps": 30.0
+          }
+        ]
+      },
+      {
+        "hops": 3,
+        "start_token": "DAI",
+        "path": "DAI -> USDC -> LINK -> DAI",
+        "edge_bps": 397.63,
+        "opt_in_tokens": 28.357713200250068,
+        "opt_in_usd": 28.3577,
+        "gross_profit_usd": 0.558302,
+        "gas_usd": 3.302974,
+        "net_profit_usd": -2.744672,
+        "legs": [
+          {
+            "dex": "SushiSwapV3_1bps",
+            "type": "V3",
+            "address": "0x31ac258b911af9a0d2669ebdfc4e39d92e96b772",
+            "in": "28.3577 DAI",
+            "out": "28.3519 USDC",
+            "fee_bps": 1.0
+          },
+          {
+            "dex": "UniswapV3_30bps",
+            "type": "V3",
+            "address": "0xfad57d2039c21811c8f2b5d5b65308aa99d31559",
+            "in": "28.3519 USDC",
+            "out": "3.91078 LINK",
+            "fee_bps": 30.0
+          },
+          {
+            "dex": "UniswapV2",
+            "type": "V2",
+            "address": "0x6d4fd456edeca58cf53a8b586cd50754547dbdb2",
+            "in": "3.91078 LINK",
+            "out": "28.916 DAI",
+            "fee_bps": 30.0
+          }
+        ]
+      },
+      {
+        "hops": 3,
+        "start_token": "DAI",
+        "path": "DAI -> WETH -> LINK -> DAI",
+        "edge_bps": 378.49,
+        "opt_in_tokens": 27.103824722193952,
+        "opt_in_usd": 27.1038,
+        "gross_profit_usd": 0.508168,
+        "gas_usd": 3.302974,
+        "net_profit_usd": -2.794807,
+        "legs": [
+          {
+            "dex": "UniswapV3_5bps",
+            "type": "V3",
+            "address": "0x60594a405d53811d3bc4766596efd80fd545a270",
+            "in": "27.1038 DAI",
+            "out": "0.0195541 WETH",
+            "fee_bps": 5.0
+          },
+          {
+            "dex": "UniswapV3_5bps",
+            "type": "V3",
+            "address": "0x5d4f3c6fa16908609bac31ff148bd002aa6b8c83",
+            "in": "0.0195541 WETH",
+            "out": "3.73112 LINK",
+            "fee_bps": 5.0
+          },
+          {
+            "dex": "UniswapV2",
+            "type": "V2",
+            "address": "0x6d4fd456edeca58cf53a8b586cd50754547dbdb2",
+            "in": "3.73112 LINK",
+            "out": "27.612 DAI",
+            "fee_bps": 30.0
+          }
+        ]
+      },
+      {
+        "hops": 3,
+        "start_token": "DAI",
+        "path": "DAI -> WETH -> LINK -> DAI",
+        "edge_bps": 370.66,
+        "opt_in_tokens": 26.588881719583092,
+        "opt_in_usd": 26.5889,
+        "gross_profit_usd": 0.488268,
+        "gas_usd": 3.302974,
+        "net_profit_usd": -2.814706,
+        "legs": [
+          {
+            "dex": "UniswapV3_5bps",
+            "type": "V3",
+            "address": "0x60594a405d53811d3bc4766596efd80fd545a270",
+            "in": "26.5889 DAI",
+            "out": "0.0191826 WETH",
+            "fee_bps": 5.0
+          },
+          {
+            "dex": "UniswapV3_30bps",
+            "type": "V3",
+            "address": "0xa6cc3c2531fdaa6ae1a3ca84c2855806728693e8",
+            "in": "0.0191826 WETH",
+            "out": "3.65753 LINK",
+            "fee_bps": 30.0
+          },
+          {
+            "dex": "UniswapV2",
+            "type": "V2",
+            "address": "0x6d4fd456edeca58cf53a8b586cd50754547dbdb2",
+            "in": "3.65753 LINK",
+            "out": "27.0772 DAI",
+            "fee_bps": 30.0
+          }
+        ]
+      },
+      {
+        "hops": 3,
+        "start_token": "DAI",
+        "path": "DAI -> WETH -> LINK -> DAI",
+        "edge_bps": 353.84,
+        "opt_in_tokens": 25.49385067855993,
+        "opt_in_usd": 25.4939,
+        "gross_profit_usd": 0.447121,
+        "gas_usd": 3.302974,
+        "net_profit_usd": -2.855854,
+        "legs": [
+          {
+            "dex": "SushiSwapV3_30bps",
+            "type": "V3",
+            "address": "0x769db46f39c42ee7ad5f71f4167c47edd281e767",
+            "in": "25.4939 DAI",
+            "out": "0.01835 WETH",
+            "fee_bps": 30.0
+          },
+          {
+            "dex": "UniswapV3_5bps",
+            "type": "V3",
+            "address": "0x5d4f3c6fa16908609bac31ff148bd002aa6b8c83",
+            "in": "0.01835 WETH",
+            "out": "3.50137 LINK",
+            "fee_bps": 5.0
+          },
+          {
+            "dex": "UniswapV2",
+            "type": "V2",
+            "address": "0x6d4fd456edeca58cf53a8b586cd50754547dbdb2",
+            "in": "3.50137 LINK",
+            "out": "25.941 DAI",
+            "fee_bps": 30.0
+          }
+        ]
+      },
+      {
+        "hops": 3,
+        "start_token": "DAI",
+        "path": "DAI -> WETH -> LINK -> DAI",
+        "edge_bps": 346.03,
+        "opt_in_tokens": 24.97330635257685,
+        "opt_in_usd": 24.9733,
+        "gross_profit_usd": 0.428396,
+        "gas_usd": 3.302974,
+        "net_profit_usd": -2.874578,
+        "legs": [
+          {
+            "dex": "SushiSwapV3_30bps",
+            "type": "V3",
+            "address": "0x769db46f39c42ee7ad5f71f4167c47edd281e767",
+            "in": "24.9733 DAI",
+            "out": "0.0179753 WETH",
+            "fee_bps": 30.0
+          },
+          {
+            "dex": "UniswapV3_30bps",
+            "type": "V3",
+            "address": "0xa6cc3c2531fdaa6ae1a3ca84c2855806728693e8",
+            "in": "0.0179753 WETH",
+            "out": "3.42733 LINK",
+            "fee_bps": 30.0
+          },
+          {
+            "dex": "UniswapV2",
+            "type": "V2",
+            "address": "0x6d4fd456edeca58cf53a8b586cd50754547dbdb2",
+            "in": "3.42733 LINK",
+            "out": "25.4017 DAI",
+            "fee_bps": 30.0
+          }
+        ]
+      },
+      {
+        "hops": 3,
+        "start_token": "DAI",
+        "path": "DAI -> USDC -> WETH -> DAI",
+        "edge_bps": 47.61,
+        "opt_in_tokens": 176.5815605937075,
+        "opt_in_usd": 176.5816,
+        "gross_profit_usd": 0.419832,
+        "gas_usd": 3.302974,
+        "net_profit_usd": -2.883143,
+        "legs": [
+          {
+            "dex": "UniswapV3_1bps",
+            "type": "V3",
+            "address": "0x5777d92f208679db4b9778590fa3cab3ac9e2168",
+            "in": "176.582 DAI",
+            "out": "176.552 USDC",
+            "fee_bps": 1.0
+          },
+          {
+            "dex": "UniswapV3_5bps",
+            "type": "V3",
+            "address": "0x88e6a0c2ddd26feeb64f039a2c41296fcb3f5640",
+            "in": "176.552 USDC",
+            "out": "0.127553 WETH",
+            "fee_bps": 5.0
+          },
+          {
+            "dex": "SushiSwapV2",
+            "type": "V2",
+            "address": "0xc3d03e4f041fd4cd388c549ee2a29a9e5075882f",
+            "in": "0.127553 WETH",
+            "out": "177.001 DAI",
+            "fee_bps": 30.0
+          }
+        ]
+      },
+      {
+        "hops": 3,
+        "start_token": "DAI",
+        "path": "DAI -> USDC -> WETH -> DAI",
+        "edge_bps": 47.35,
+        "opt_in_tokens": 170.19788401176973,
+        "opt_in_usd": 170.1979,
+        "gross_profit_usd": 0.4025,
+        "gas_usd": 3.302974,
+        "net_profit_usd": -2.900475,
+        "legs": [
+          {
+            "dex": "SushiSwapV3_1bps",
+            "type": "V3",
+            "address": "0x31ac258b911af9a0d2669ebdfc4e39d92e96b772",
+            "in": "170.198 DAI",
+            "out": "170.153 USDC",
+            "fee_bps": 1.0
+          },
+          {
+            "dex": "UniswapV3_5bps",
+            "type": "V3",
+            "address": "0x88e6a0c2ddd26feeb64f039a2c41296fcb3f5640",
+            "in": "170.153 USDC",
+            "out": "0.122929 WETH",
+            "fee_bps": 5.0
+          },
+          {
+            "dex": "SushiSwapV2",
+            "type": "V2",
+            "address": "0xc3d03e4f041fd4cd388c549ee2a29a9e5075882f",
+            "in": "0.122929 WETH",
+            "out": "170.6 DAI",
+            "fee_bps": 30.0
+          }
+        ]
+      }
+    ],
+    "top_spreads": [
+      {
+        "pair": "UNI/USDT",
+        "buy_dex": "UniswapV3_30bps (30.0bps)",
+        "sell_dex": "UniswapV3_100bps (100.0bps)",
+        "buy_addr": "0x3470447f3cecffac709d3e783a307790b0208d60",
+        "sell_addr": "0xfe47dad3d8072a7c5e38202bc4b82d322163e2b6",
+        "gross_spread_bps": 3085.22,
+        "total_fee_bps": 130.0,
+        "net_edge_bps": 2915.51,
+        "min_tvl_usd": 1590.63
+      },
+      {
+        "pair": "SUSHI/WETH",
+        "buy_dex": "SushiSwapV2 (30.0bps)",
+        "sell_dex": "ShibaSwap (30.0bps)",
+        "buy_addr": "0x795065dcc9f64b5614c407a6efdc400da6221fb0",
+        "sell_addr": "0x6cbefa95e42960e579c2a3058c05c6a08e2498e9",
+        "gross_spread_bps": 318.87,
+        "total_fee_bps": 60.0,
+        "net_edge_bps": 257.05,
+        "min_tvl_usd": 3496.32
+      },
+      {
+        "pair": "LDO/WETH",
+        "buy_dex": "UniswapV2 (30.0bps)",
+        "sell_dex": "UniswapV3_30bps (30.0bps)",
+        "buy_addr": "0x454f11d58e27858926d7a4ece8bfea2c33e97b13",
+        "sell_addr": "0xa3f558aebaecaf0e11ca4b2199cc5ed341edfd74",
+        "gross_spread_bps": 167.1,
+        "total_fee_bps": 60.0,
+        "net_edge_bps": 106.18,
+        "min_tvl_usd": 6352.2
+      },
+      {
+        "pair": "LINK/UNI",
+        "buy_dex": "UniswapV3_30bps (30.0bps)",
+        "sell_dex": "UniswapV2 (30.0bps)",
+        "buy_addr": "0x9f178e86e42ddf2379cb3d2acf9ed67a1ed2550a",
+        "sell_addr": "0x9b2662dc8b80b0fe79310ad316b943cb5bb15e8b",
+        "gross_spread_bps": 156.23,
+        "total_fee_bps": 60.0,
+        "net_edge_bps": 95.38,
+        "min_tvl_usd": 3435.38
+      },
+      {
+        "pair": "LINK/WETH",
+        "buy_dex": "UniswapV3_30bps (30.0bps)",
+        "sell_dex": "SushiSwapV2 (30.0bps)",
+        "buy_addr": "0xa6cc3c2531fdaa6ae1a3ca84c2855806728693e8",
+        "sell_addr": "0xc40d16476380e4037e6b1a2594caf6a6cc8da967",
+        "gross_spread_bps": 150.6,
+        "total_fee_bps": 60.0,
+        "net_edge_bps": 89.79,
+        "min_tvl_usd": 14759.31
+      }
+    ]
+  },
+  {
+    "chain": "base",
+    "block_number": 66238529,
+    "timestamp_utc": "2026-12-05T02:34:40Z",
+    "snapshot_path": "arb_scanner/snapshots\\base_block_66238529.json",
+    "num_tokens": 10,
+    "num_pools": 43,
+    "active_v2": 10,
+    "active_v3": 33,
+    "gas_price_gwei": 0.006005722,
+    "native_usd": 1383.8973224157603,
+    "full_p2_time_ms": 44.1,
+    "full_p2_gross_usd": 6.5e-05,
+    "full_p2_dual_usd": 6.5e-05,
+    "full_p2_min_flow_usd": 0.0,
+    "full_p2_active_pools": 2,
+    "v2_p2_time_ms": 2.7,
+    "v2_p1_time_ms": 151.72,
+    "v2_speedup": 56.2,
+    "v2_p2_gross_usd": 0.0,
+    "v2_p1_gross_usd": 0.0,
+    "top_cycles": [],
+    "top_spreads": [
+      {
+        "pair": "USDC/WETH",
+        "buy_dex": "SushiSwapV2 (30.0bps)",
+        "sell_dex": "UniswapV3_5bps (5.0bps)",
+        "buy_addr": "0x2f8818d1b0f3e3e295440c1c0cddf40aaa21fa87",
+        "sell_addr": "0xd0b53d9277642d899df5c87a3966a349a798f224",
+        "gross_spread_bps": 36.74,
+        "total_fee_bps": 35.0,
+        "net_edge_bps": 1.63,
+        "min_tvl_usd": 2510.43
+      },
+      {
+        "pair": "WETH/cbBTC",
+        "buy_dex": "UniswapV3_5bps (5.0bps)",
+        "sell_dex": "UniswapV3_30bps (30.0bps)",
+        "buy_addr": "0x7aea2e8a3843516afa07293a10ac8e49906dabd1",
+        "sell_addr": "0x8c7080564b5a792a33ef2fd473fba6364d5495e5",
+        "gross_spread_bps": 24.84,
+        "total_fee_bps": 35.0,
+        "net_edge_bps": -10.23,
+        "min_tvl_usd": 1229290.19
+      },
+      {
+        "pair": "WETH/cbETH",
+        "buy_dex": "UniswapV3_5bps (5.0bps)",
+        "sell_dex": "BaseSwapV2 (25.0bps)",
+        "buy_addr": "0x10648ba41b8565907cfa1496765fa4d95390aa0d",
+        "sell_addr": "0x07cfa5df24fb17486af0cbf6c910f24253a674d3",
+        "gross_spread_bps": 18.74,
+        "total_fee_bps": 30.0,
+        "net_edge_bps": -11.3,
+        "min_tvl_usd": 1958.97
+      },
+      {
+        "pair": "USDC/cbBTC",
+        "buy_dex": "UniswapV3_100bps (100.0bps)",
+        "sell_dex": "UniswapV3_5bps (5.0bps)",
+        "buy_addr": "0x3e7586d52a9d07f8611b8ecf6ccc8a689c34a659",
+        "sell_addr": "0xfbb6eed8e7aa03b138556eedaf5d271a5e1e43ef",
+        "gross_spread_bps": 94.4,
+        "total_fee_bps": 105.0,
+        "net_edge_bps": -11.54,
+        "min_tvl_usd": 2236.22
+      },
+      {
+        "pair": "DAI/USDbC",
+        "buy_dex": "BaseSwapV2 (25.0bps)",
+        "sell_dex": "PancakeV3_1bps (1.0bps)",
+        "buy_addr": "0x6d3c5a4a7ac4b1428368310e4ec3bb1350d01455",
+        "sell_addr": "0xe4eff19c7ace186ba39fd3ed639b2d34171f7eff",
+        "gross_spread_bps": 3.07,
+        "total_fee_bps": 26.0,
+        "net_edge_bps": -22.94,
+        "min_tvl_usd": 1235.98
+      }
+    ]
+  },
+  {
+    "chain": "bsc",
+    "block_number": 137491883,
+    "timestamp_utc": "2026-12-05T02:34:42Z",
+    "snapshot_path": "arb_scanner/snapshots\\bsc_block_137491883.json",
+    "num_tokens": 12,
+    "num_pools": 117,
+    "active_v2": 50,
+    "active_v3": 67,
+    "gas_price_gwei": 0.05,
+    "native_usd": 426.2530369269472,
+    "full_p2_time_ms": 161.29,
+    "full_p2_gross_usd": 0.000218,
+    "full_p2_dual_usd": 0.000619,
+    "full_p2_min_flow_usd": -1.407512,
+    "full_p2_active_pools": 8,
+    "v2_p2_time_ms": 20.55,
+    "v2_p1_time_ms": 645.39,
+    "v2_speedup": 31.41,
+    "v2_p2_gross_usd": 0.0,
+    "v2_p1_gross_usd": 0.0,
+    "top_cycles": [
+      {
+        "hops": 3,
+        "start_token": "BTCB",
+        "path": "BTCB -> XRP -> WBNB -> BTCB",
+        "edge_bps": 4.73,
+        "opt_in_tokens": 2.8467984854340255e-05,
+        "opt_in_usd": 1.2506,
+        "gross_profit_usd": 0.000296,
+        "gas_usd": 0.007459,
+        "net_profit_usd": -0.007163,
+        "legs": [
+          {
+            "dex": "PancakeV3_5bps",
+            "type": "V3",
+            "address": "0xe3d9f8ef633666771b7f1995aaedeb67d1b3c853",
+            "in": "2.8468e-05 BTCB",
+            "out": "1.74945 XRP",
+            "fee_bps": 5.0
+          },
+          {
+            "dex": "ApeSwapV2",
+            "type": "V2",
+            "address": "0x6f0f18f5fcc1466ec41c8106689e10befe68d1c0",
+            "in": "1.74945 XRP",
+            "out": "0.00293632 WBNB",
+            "fee_bps": 20.0
+          },
+          {
+            "dex": "PancakeV3_1bps",
+            "type": "V3",
+            "address": "0x62edaf2a56c9fb55be5f9b1399ac067f6a37013b",
+            "in": "0.00293632 WBNB",
+            "out": "2.84747e-05 BTCB",
+            "fee_bps": 1.0
+          }
+        ]
+      }
+    ],
+    "top_spreads": [
+      {
+        "pair": "CAKE/WBNB",
+        "buy_dex": "ApeSwapV2 (20.0bps)",
+        "sell_dex": "PancakeV3_5bps (5.0bps)",
+        "buy_addr": "0x60593abea55e9ea9d31c1b6473191cd2475a720d",
+        "sell_addr": "0xafb2da14056725e3ba3a30dd846b6bbbd7886c56",
+        "gross_spread_bps": 28.06,
+        "total_fee_bps": 25.0,
+        "net_edge_bps": 3.0,
+        "min_tvl_usd": 12348.59
+      },
+      {
+        "pair": "LINK/WBNB",
+        "buy_dex": "PancakeV3_25bps (25.0bps)",
+        "sell_dex": "ApeSwapV2 (20.0bps)",
+        "buy_addr": "0x0e1893beeb4d0913d26b9614b18aea29c56d94b9",
+        "sell_addr": "0x092ada3818db7fbb8e0a2124ff218c5125c1cce6",
+        "gross_spread_bps": 42.72,
+        "total_fee_bps": 45.0,
+        "net_edge_bps": -2.43,
+        "min_tvl_usd": 9373.08
+      },
+      {
+        "pair": "USDT/WBNB",
+        "buy_dex": "UniswapV3_100bps (100.0bps)",
+        "sell_dex": "PancakeV3_5bps (5.0bps)",
+        "buy_addr": "0x4d170f8714367c44787ae98259ce8adb72240067",
+        "sell_addr": "0x36696169c63e42cd08ce11f5deebbcebae652050",
+        "gross_spread_bps": 100.78,
+        "total_fee_bps": 105.0,
+        "net_edge_bps": -5.23,
+        "min_tvl_usd": 1328.22
+      },
+      {
+        "pair": "SOL/WBNB",
+        "buy_dex": "PancakeV3_5bps (5.0bps)",
+        "sell_dex": "PancakeV2 (25.0bps)",
+        "buy_addr": "0xbffec96e8f3b5058b1817c14e4380758fada01ef",
+        "sell_addr": "0x40cc5022c928c8f763b810a90a055856dd99b31c",
+        "gross_spread_bps": 21.93,
+        "total_fee_bps": 30.0,
+        "net_edge_bps": -8.13,
+        "min_tvl_usd": 7235.6
+      },
+      {
+        "pair": "BTCB/WBNB",
+        "buy_dex": "BiswapV2 (20.0bps)",
+        "sell_dex": "UniswapV3_5bps (5.0bps)",
+        "buy_addr": "0xc7e9d76ba11099af3f330ff829c5f442d571e057",
+        "sell_addr": "0x28df0835942396b7a1b7ae1cd068728e6ddbbafd",
+        "gross_spread_bps": 16.86,
+        "total_fee_bps": 25.0,
+        "net_edge_bps": -8.17,
+        "min_tvl_usd": 73318.1
+      }
+    ]
+  }
+]

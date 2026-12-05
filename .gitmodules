@@ -1,0 +1,6 @@
+[submodule "cfmm-routing-code"]
+	path = cfmm-routing-code
+	url = https://github.com/angeris/cfmm-routing-code.git
+[submodule "CFMMRouter.jl"]
+	path = CFMMRouter.jl
+	url = https://github.com/bcc-research/CFMMRouter.jl.git
